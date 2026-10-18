@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "squarefree-gap-parity"
-version = "0.1.0"
-description = "Pre-registered test showing the serial memory in prime-gap digit-sum parity is not prime-specific (it appears, more strongly, in squarefree-number gaps)"
+version = "0.2.0"
+description = "Pre-registered cross-sieve test of whether digit-sum-parity serial memory in prime gaps is prime-specific (squarefree and sums-of-two-squares controls)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
@@ -13,20 +13,18 @@ authors = [{ name = "MV2, Munim, Inc.", email = "mv2@munimtech.com" }]
 keywords = [
     "number-theory",
     "squarefree-numbers",
+    "sums-of-two-squares",
     "prime-gaps",
-    "digit-sum",
-    "thue-morse",
+    "digit-sums",
     "serial-correlation",
     "permutation-null",
     "reproducible-research",
-    "pre-registration",
 ]
 classifiers = [
     "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Mathematics",
     "Intended Audience :: Science/Research",
-    "Development Status :: 4 - Beta",
 ]
 
 [project.urls]
@@ -34,4 +32,4 @@ Homepage = "https://github.com/munimtechnologies/squarefree-gap-parity"
 Source = "https://github.com/munimtechnologies/squarefree-gap-parity"
 
 [tool.setuptools]
-py-modules = ["squarefree_gap_parity"]
+py-modules = ["squarefree_gap_parity", "sumsq_gap_parity"]
